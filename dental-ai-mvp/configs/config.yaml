@@ -1,0 +1,53 @@
+# Dental AI Pipeline Configuration
+
+# Model settings
+model:
+  device: "cuda"  # or "cpu"
+  batch_size: 1
+  num_points: 4096
+
+# TripoSR settings
+triposr:
+  model_path: null  # Path to TripoSR model directory (optional, will auto-detect if null)
+  render_resolution: 512  # Resolution for rendered images
+  temp_dir: null  # Temporary directory for intermediate files (optional, uses system temp if null)
+
+# Paths
+paths:
+  input_dir: "data/inputs"
+  output_dir: "data/outputs"
+  rules_dir: "data/rules"
+  samples_dir: "data/samples"
+  blender_executable: "E:\\Blender\\blender"  
+
+# Validation thresholds
+validation:
+  min_thickness_mm: 0.5
+  max_thickness_mm: 2.0
+  margin_integrity_tolerance: 0.1
+  occlusion_gap_min_mm: 0.1
+  occlusion_gap_max_mm: 0.5
+
+# Correction parameters
+correction:
+  smoothing_passes: 3
+  smoothing_factor: 0.5
+  offset_distance_mm: 0.1
+  decimation_ratio: 0.5
+
+# Blender refinement settings
+blender:
+  shrinkwrap_distance: 0.05
+  smooth_iterations: 10
+  export_format: "stl"
+
+# API settings
+api:
+  host: "0.0.0.0"
+  port: 8000
+  timeout_seconds: 300
+
+# Logging
+logging:
+  level: "INFO"
+  log_file: "logs/pipeline.log"

@@ -1,0 +1,25 @@
+# Core dependencies for dental AI pipeline MVP
+
+# Deep learning and AI
+torch
+# pointe install: pip install git+https://github.com/openai/point-e
+
+# Mesh processing
+trimesh
+numpy
+# open3d - Optional, install separately if needed (supports Python 3.8-3.11)
+# For Python 3.13+, Open3D may not be available. The code will work with trimesh only.
+# Install with: pip install open3d (if available for your Python version)
+# Or use conda: conda install -c open3d-admin open3d
+
+# Data validation and configuration
+pydantic
+pyyaml
+
+# API framework
+fastapi
+uvicorn
+
+# Image and HTTP utilities
+pillow
+requests

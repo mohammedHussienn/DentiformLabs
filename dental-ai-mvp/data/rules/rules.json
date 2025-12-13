@@ -1,0 +1,26 @@
+{
+  "thickness_rules": {
+    "min_thickness_mm": 0.5,
+    "max_thickness_mm": 2.0,
+    "check_regions": ["occlusal", "axial", "marginal"]
+  },
+  "margin_rules": {
+    "integrity_tolerance_mm": 0.1,
+    "require_continuous": true,
+    "check_undercuts": true
+  },
+  "occlusion_rules": {
+    "min_gap_mm": 0.1,
+    "max_gap_mm": 0.5,
+    "check_contacts": true
+  },
+  "geometry_rules": {
+    "no_self_intersections": true,
+    "watertight_required": true,
+    "max_angle_degrees": 45
+  },
+  "quality_rules": {
+    "min_triangle_quality": 0.1,
+    "max_aspect_ratio": 10.0
+  }
+}
